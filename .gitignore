@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets / environnement (garder uniquement les exemples)
+.env
+**/.env
+!**/.env.example
+
+# Index vectoriel (régénéré avec `python -m app.ingest`)
+backend/chroma_db/
+
+# Node / Expo
+node_modules/
+dist/
+.expo/
+*.tsbuildinfo
+
+# Divers
+*.log
+.claude/
+.DS_Store
